@@ -1,4 +1,4 @@
-# CodeAlpha_Hagman-Game
+# CodeAlpha_Hangman-Game
 
 Hangman Game 
 
